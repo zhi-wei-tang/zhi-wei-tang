@@ -1,6 +1,6 @@
 <img src="images/photo.jpg" align="right" width="132" alt="Zhiwei Tang">
 
-## Zhiwei Tang <sub><sup>汤智伟</sup></sub>
+### Zhiwei Tang <sub><sup>汤智伟</sup></sub>
 
 M.S. Computer Science @ **New York University**<br>
 LLM agents · deep research · evaluation
